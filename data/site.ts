@@ -1,6 +1,6 @@
 export const site = {
   name: "Nadhir Bendraou",
-  role: "Full-stack Developer & AI/ML Engineer",
+  role: "Full-stack Developer & AI Engineering Enthusiast",
   location: "Algeria",
   address: "Froha, Mascara, Algeria",
   phone: "0656514320",
@@ -19,8 +19,7 @@ export const site = {
   services: [
     "Full-stack web development",
     "Web, desktop, and mobile frontends",
-    "Backend APIs, databases, and DevOps",
-    "ML and AI engineering",
+    "Backend APIs, databases, and Docker deployments",
     "Custom platforms and software",
   ],
   socials: [

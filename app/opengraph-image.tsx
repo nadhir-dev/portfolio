@@ -62,7 +62,7 @@ export default function OpenGraphImage() {
             {site.role}
           </div>
           <div style={{ fontSize: "24px", color: "#a3a3a3", maxWidth: "900px" }}>
-            Building fast, scalable web, desktop, mobile, and AI products.
+            Building fast, scalable web, desktop, and mobile products.
           </div>
         </div>
       </div>

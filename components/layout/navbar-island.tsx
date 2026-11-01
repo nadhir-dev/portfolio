@@ -56,7 +56,7 @@ const navItems: MenuItem[] = [
       items: [
         {
           title: "My story",
-          desc: "Building fast, scalable products across web, desktop, mobile, and AI.",
+          desc: "Building fast, scalable products across web, desktop, and mobile.",
           icon: Zap,
           href: "/#about",
           tag: "Bio",
@@ -116,7 +116,7 @@ const navItems: MenuItem[] = [
     hasDropdown: true,
     content: {
       heading: "Tech stack",
-      subheading: "Full-stack, DevOps, and AI/ML",
+      subheading: "Full-stack, Docker, and AI experiments",
       items: [
         {
           title: "Full-stack toolkit",

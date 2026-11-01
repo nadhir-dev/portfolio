@@ -36,7 +36,7 @@ export function websiteJsonLd(): Record<string, unknown> {
     name: site.name,
     url: siteUrl,
     description:
-      "Portfolio of Nadhir Bendraou, a full-stack developer and AI/ML engineer.",
+      "Portfolio of Nadhir Bendraou, a full-stack developer and AI engineering enthusiast.",
     inLanguage: "en",
     author: {
       "@type": "Person",

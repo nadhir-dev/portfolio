@@ -4,7 +4,7 @@ import ScrollReveal from "@/components/shared/scroll-reveal";
 import { site } from "@/data/site";
 
 const CONTENT =
-  "I'm Nadhir, a full-stack developer and ESI SBA student from Algeria. Since 2024 I've built fast, scalable web, desktop, and mobile products, with a growing focus on ML and AI. I care about clean code, performance, and systems that stay simple.";
+  "I'm Nadhir, a full-stack developer and ESI SBA student from Algeria. Since 2024 I've built fast, scalable web, desktop, and mobile products, with a growing interest in AI engineering. I care about clean code, performance, and systems that stay simple.";
 
 export default function About() {
   return (

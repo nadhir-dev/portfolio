@@ -181,7 +181,7 @@ export default function Hero() {
                 <div className="absolute bottom-5 left-1/2 w-full -translate-x-1/2 px-6">
                     <div className="flex justify-center">
                         <BlurText
-                            text="Building fast, scalable products across web, desktop, mobile, and AI."
+                            text="Building fast, scalable products across web, desktop, and mobile."
                             delay={150}
                             animateBy="words"
                             direction="top"

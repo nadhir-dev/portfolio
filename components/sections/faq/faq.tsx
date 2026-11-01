@@ -20,7 +20,7 @@ const faqItems: ReadonlyArray<FAQItem> = [
         value: "account",
         question: "What services do you offer?",
         answer:
-            "I build full-stack products and frontends across web, desktop, and mobile — websites, platforms, dashboards, and custom software. I also work on ML and AI engineering, from model experiments to production APIs.",
+            "I build full-stack products and frontends across web, desktop, and mobile — websites, platforms, dashboards, and custom software. I'm also exploring AI engineering as a beginner and sharing what I learn.",
     },
     {
         value: "collaboration",
@@ -56,7 +56,7 @@ const faqItems: ReadonlyArray<FAQItem> = [
         value: "learning",
         question: "What are you currently learning?",
         answer:
-            "Math, computer science, algorithms, and ML/AI engineering. I also create content about what I learn and share it online.",
+            "Math, computer science, algorithms, and the fundamentals of AI engineering. I also create content about what I learn and share it online.",
     },
     {
         value: "billing",

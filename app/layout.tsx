@@ -22,9 +22,10 @@ const newsreader = Newsreader({
   subsets: ["latin"],
 });
 
-const title = "Nadhir Bendraou | Full-stack Developer & AI/ML Engineer";
+const title =
+  "Nadhir Bendraou | Full-stack Developer & AI Engineering Enthusiast";
 const description =
-  "Full-stack developer and ESI SBA student building fast, scalable web, desktop, mobile, and AI products.";
+  "Full-stack developer and ESI SBA student building fast, scalable web, desktop, and mobile products, with a growing interest in AI engineering.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(`https://${site.domain}`),
@@ -33,8 +34,7 @@ export const metadata: Metadata = {
   keywords: [
     "Nadhir Bendraou",
     "Full-stack developer",
-    "AI engineer",
-    "ML engineer",
+    "AI engineering enthusiast",
     "Next.js developer",
     "ElysiaJS",
     "Bun",
