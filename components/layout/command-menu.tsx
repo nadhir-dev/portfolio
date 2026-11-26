@@ -6,6 +6,7 @@ import type { CSSProperties } from "react";
 import {
   Calendar,
   Command as CommandIcon,
+  FileText,
   FolderKanban,
   Github,
   HelpCircle,
@@ -276,6 +277,12 @@ export function CommandMenu() {
               <Calendar />
               Book a call
             </CommandItem>
+            {site.resumeUrl && (
+              <CommandItem onSelect={() => openLink(site.resumeUrl)}>
+                <FileText />
+                Download CV
+              </CommandItem>
+            )}
             <CommandItem onSelect={() => openLink(socialHref("LinkedIn"))}>
               <Linkedin />
               LinkedIn

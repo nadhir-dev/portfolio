@@ -13,7 +13,7 @@ export const site = {
   responseTime: "minutes to hours",
   languages: "Arabic (native), French (2A), English (B2)",
   experienceStartYear: 2024,
-  resumeUrl: "",
+  resumeUrl: "/cv/Nadhir_Bendraou_CV.pdf",
   newsletterUrl: "",
   bookingUrl: "https://cal.com/nadhir",
   services: [
