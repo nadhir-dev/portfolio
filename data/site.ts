@@ -4,7 +4,7 @@ export const site = {
   location: "Algeria",
   address: "Froha, Mascara, Algeria",
   phone: "0656514320",
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "nadhir.code@gmail.com",
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hi@nadhirbendraou.com",
   domain: "nadhirbendraou.com",
   school: "ESI SBA",
   schoolUrl: "https://www.esi-sba.dz/",
