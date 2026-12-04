@@ -1,10 +1,12 @@
+export const CONTACT_EMAIL = "hi@nadhirbendraou.com";
+
 export const site = {
   name: "Nadhir Bendraou",
   role: "Full-stack Developer & AI Engineering Enthusiast",
   location: "Algeria",
   address: "Froha, Mascara, Algeria",
   phone: "0656514320",
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hi@nadhirbendraou.com",
+  email: CONTACT_EMAIL,
   domain: "nadhirbendraou.com",
   school: "ESI SBA",
   schoolUrl: "https://www.esi-sba.dz/",

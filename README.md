@@ -26,9 +26,7 @@ Create `.env` locally:
 
 ```bash
 RESEND_API_KEY=
-CONTACT_TO_EMAIL=hi@nadhirbendraou.com
 CONTACT_FROM_EMAIL="Portfolio <contact@portfolio.nadhirbendraou.com>"
-NEXT_PUBLIC_CONTACT_EMAIL=hi@nadhirbendraou.com
 NEXT_PUBLIC_GITHUB_URL=https://github.com/nadhir-dev
 NEXT_PUBLIC_INSTAGRAM_URL=https://www.instagram.com/nadhir.dev
 NEXT_PUBLIC_LINKEDIN_URL=https://www.linkedin.com/in/nadhirdev

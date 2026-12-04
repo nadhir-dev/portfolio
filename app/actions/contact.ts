@@ -1,6 +1,7 @@
 "use server";
 
 import { Resend } from "resend";
+import { CONTACT_EMAIL } from "@/data/site";
 import type { ContactState } from "@/lib/contact";
 
 const escapeHtml = (value: string) =>
@@ -45,10 +46,7 @@ export async function sendContactEmail(
     };
   }
 
-  const to =
-    process.env.CONTACT_TO_EMAIL ||
-    process.env.NEXT_PUBLIC_CONTACT_EMAIL ||
-    "hi@nadhirbendraou.com";
+  const to = CONTACT_EMAIL;
   const from =
     process.env.CONTACT_FROM_EMAIL || "Portfolio <onboarding@resend.dev>";
 
